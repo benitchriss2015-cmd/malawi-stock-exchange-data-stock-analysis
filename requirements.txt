@@ -1,0 +1,21 @@
+# Focus 1: PDF Extraction and Data Manipulation
+tabula-py
+camelot-py[cv] # Include Camelot as a potential alternative/backup
+pdfplumber
+pandas
+requests # For downloading PDFs and scraping the listing page
+
+# Focus 2: Database Management
+SQLAlchemy
+psycopg2-binary # PostgreSQL driver
+beautifulsoup4  # For parsing HTML in scraping
+
+# Focus 3: REST API Development
+fastapi
+uvicorn[standard]
+
+# Core Utilities and Configuration
+pydantic-settings      # For configuration management
+pydantic # For data models and validation
+python-dotenv # For loading environment variables
+ipykernel
